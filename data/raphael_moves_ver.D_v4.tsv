@@ -1,0 +1,196 @@
+character	version	id	parent_id	same_as	variant_of	step	command	official_order	name_jp	hit_level	condition	startup	on_block	on_hit	on_counter	total_frames	damage	notes
+Raphael	VerD	r001				1	A			H								既存入力とマージして使用
+Raphael	VerD	r002	r001			2	AA	010	チェーンバイオネット	H/H							12/17	一段目Gキャンセル可
+Raphael	VerD	r003	r001			2	AB	020	フラッシュバレット	H/H							12/19	A,BでプレパラションDへシフト
+Raphael	VerD	r004	r001			2	A2A	030	サーペンタイン	H/L							12/12	
+Raphael	VerD	r005				1	A6	040	ライトニングタロン	H							25	A6でプレパラションBへシフト
+Raphael	VerD	r006				1	4A	050	ヴォイスシェイパー	H							26	
+Raphael	VerD	r007				1	1A	060	エボニータロン	L							22	
+Raphael	VerD	r008				1	2A	070	ロストタロン	SM							15	
+Raphael	VerD	r009				1	3A	080	ブラッドスライド	M	近距離						22	
+Raphael	VerD	r010			r009	1	3A		ブラッドスライド	M	遠距離						20	
+Raphael	VerD	r011				1	6A	090	テンプルバスター	H							16	
+Raphael	VerD	r012				1	66A			H								
+Raphael	VerD	r013	r012			2	66AA			H/H								
+Raphael	VerD	r014	r013			3	66AAB	100	ブラッドラスト	H/H/M							22/25/25	66AABでプレパラションBへシフト
+Raphael	VerD	r015				1	44A	110	バックフレーレ	H							20	
+Raphael	VerD	r016				1	44aB	120	フュネラルドレッド	M!							85	Gキャンセル可 / スライド入力
+Raphael	VerD	r017				1	B			M								コマンド推定(要画像確認)
+Raphael	VerD	r018	r017			2	BB	130	ダブルフラップ	M/M							15/20	一段目Gキャンセル可 / コマンド推定(要画像確認)
+Raphael	VerD	r019				1	4B			H								コマンド推定(要画像確認)
+Raphael	VerD	r020	r019			2	4BB	140	バイザースプリット	H/M							27/30	二段目ホールド可 / コマンド推定(要画像確認)
+Raphael	VerD	r021	r019		r020	2	4B[B]		バイザースプリット	H/M	二段目ホールド						27/36	ホールド時の効果は要確認
+Raphael	VerD	r022				1	1B			L								コマンド推定(要画像確認)
+Raphael	VerD	r023	r022			2	1BB	150	クレバーニードル	L/L							18/20	コマンド推定(要画像確認)
+Raphael	VerD	r024				1	2B	160	ヴォイドコール	M							20	コマンド推定(要画像確認)
+Raphael	VerD	r025				1	3B	170	ファルコンスレイヤー	M	近距離						28	コマンド推定(要画像確認)
+Raphael	VerD	r026			r025	1	3B		ファルコンスレイヤー	M	遠距離						22	
+Raphael	VerD	r027				1	6B			H								6BでプレパラションDへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r028	r027			2	6BB	180	ラピッドタック	H/H							15/16	6BBでプレパラションBへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r029	r028			3	6BBB	190	ラピッドタックプラス	H/H/M							15/16/22	6BBBでプレパラションCへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r030				1	66B	200	リードジェザイル	M							28	66BでプレパラションCへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r031				1	44B	210	カダベラスフェザー	M							28	コマンド推定(要画像確認)
+Raphael	VerD	r032				1	K	220	ベノムハイキック	H							19	
+Raphael	VerD	r033				1	6K	230	ポイズンヒールインパクト	H							17	
+Raphael	VerD	r034				1	1K	240	タランテラタップキック	L							25	コマンド推定(要画像確認)
+Raphael	VerD	r035				1	2K	250	ハームローキック	L							16	
+Raphael	VerD	r036				1	3K	260	ベノムトゥキック	M							20	コマンド推定(要画像確認)
+Raphael	VerD	r037				1	4K	270	ヘッドハンターキック	H							21	
+Raphael	VerD	r038				1	66K	280	ブラックムーン	M							28	
+Raphael	VerD	r039				1	44K	290	ハームサイドキック	H							20	44K,214でステップアリエールへシフト(記号OCR不確実) / コマンド推定(要画像確認)
+Raphael	VerD	r040				1	A+B	300	ルーアンボナパルト	M/M							16/34	ホールド可
+Raphael	VerD	r041			r040	1	[A+B]		ルーアンボナパルト	M/M	ホールド							
+Raphael	VerD	r042	r040			2	A+B,A	310	ルーアンボナパルトプラス	M/M/L							16/34/18	一段目ホールド可
+Raphael	VerD	r043	r040		r042	2	[A+B],A		ルーアンボナパルトプラス	M/M/L	一段目ホールド							
+Raphael	VerD	r044				1	4A+B	320	ハヴォックストーム	M							19/25	
+Raphael	VerD	r045				1	3A+B	330	サイフォンブラッド	L							40	コマンド推定(要画像確認)
+Raphael	VerD	r046				1	66A+B	340	ワイヴァーンテール	M							30	Gキャンセル可
+Raphael	VerD	r047				1	9A+B	350	ブラッディーヒム	H/M							15/22	インパクト性能(対横属性上中段)あり / 9A+BでプレパラションBへシフト / 公式『上中』をH/Mとして転記 / コマンド推定(要画像確認)
+Raphael	VerD	r048				1	1A+B	360	フラッターパリング	-								インパクト性能(対横属性上中段)あり / 1A+BでプレパラションBへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r049	r048			2	1A+B,B	370	ランページバレット	M/M/M/M/M							4/4/4/4/4	FP中B,⇧or⇩で軸移動 / 公式『中中中中』を5発として転記
+Raphael	VerD	r050	r049			3	1A+B,B,B	380	ランページバレットプラス	M/M/M/M/M/M							4/4/4/4/4/28	FP中B,BでプレパラションCへシフト / 公式『中中中中・中』を5+1発として転記
+Raphael	VerD	r051				1	FCA	390	ロストタロン	SM							15	
+Raphael	VerD	r052				1	FC3A			H								コマンド推定(要画像確認)
+Raphael	VerD	r053	r052			2	FC3AA			H/H								コマンド推定(要画像確認)
+Raphael	VerD	r054	r053			3	FC3AAB	400	ミッドナイトテラー	H/H/L							23/28/19	FC3AABでプレパラションBへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r055				1	FCB	410	スケイルファング	M							18	
+Raphael	VerD	r056				1	FC3B	420	スティングシャドウ	L							25	FC3BでプレパラションBへシフト / コマンド推定(要画像確認)
+Raphael	VerD	r057				1	FCK	430	ハームローキック	L							12	
+Raphael	VerD	r058				1	WSA	440	フレンジィタロン	H							22	
+Raphael	VerD	r059				1	WSB	450	バーストフラップ	M							23	
+Raphael	VerD	r060				1	WSK	460	ライジングハームキック	M							20	
+Raphael	VerD	r061				1	BTA	470	バイオネットターン	H							18	
+Raphael	VerD	r062				1	BTB	480	フラップターン	M							27	
+Raphael	VerD	r063				1	BTK	490	ベノムハイキックターン	H							15	
+Raphael	VerD	r064				1	FCBTA	500	シンクターンバイオネット	L							15	
+Raphael	VerD	r065				1	FCBTB	510	シンクターンフラップ	M							26	
+Raphael	VerD	r066				1	FCBTK	520	シンクターンハームロー	L							10	
+Raphael	VerD	r067				1	WJA	530	エアアルコン	H							25	
+Raphael	VerD	r068				1	WJB	540	エアレイド	M							29	
+Raphael	VerD	r069				1	WJK	550	カオスクレッセント	M							25	
+Raphael	VerD	r070				1	WLA	560	ダイバーアルコン	L							24	ジャンプ遅出し
+Raphael	VerD	r071				1	WLB	570	ダイバーレイド	M							29	ジャンプ遅出し
+Raphael	VerD	r072				1	WLK	580	ダーククレッセント	M							23	ジャンプ遅出し
+Raphael	VerD	r073				1	236	590	ステップアヴァン	-								前方ステップ
+Raphael	VerD	r074	r073		r073	1	236自動反撃		自動反撃	-	近距離で上段・突きをくぐった時						25	自動反撃発動
+Raphael	VerD	r075	r073			2	236A			M								
+Raphael	VerD	r076	r075			3	236AB	600	スカーレットロアー	M/M							21/25	
+Raphael	VerD	r077	r073			2	236B	610	ドレッドバレル	M							54	
+Raphael	VerD	r078	r073			2	236K	620	ベノムトゥック	M							20	
+Raphael	VerD	r079	r073			2	236A+B	630	ファーレンアビス	M							39	
+Raphael	VerD	r080				1	214	640	ステップアリエール	-								後方ステップ
+Raphael	VerD	r081	r080			2	214A	650	ホーンテッドタロン	L							27	
+Raphael	VerD	r082	r080			2	214B	660	クリムゾントラドール	M							28	ホールド可
+Raphael	VerD	r083	r080		r082	2	214[B]		クリムゾントラドール	M	ホールド						40	ホールド時はインパクト性能(対縦属性上中段)あり
+Raphael	VerD	r084	r080			2	214K	670	アンブレスクローキック	M							30	24
+Raphael	VerD	r085				1	B+K	680	ルーガルフォーム	-								避け性能(対突き・縦・上中段)あり
+Raphael	VerD	r086				1	B+K			-	突き・縦回避後							
+Raphael	VerD	r087	r086			2	B+K,A			M	突き・縦回避後							
+Raphael	VerD	r088	r087			3	B+K,A,A	690		M/M	突き・縦回避後						18/20	
+Raphael	VerD	r089	r086			2	B+K,B	700		M	突き・縦回避後						25	B入力でプレパラションCへシフト
+Raphael	VerD	r090	r086			2	B+K,K	710		M	突き・縦回避後						19	
+Raphael	VerD	r091				1	B+K			-	上中段横回避後							
+Raphael	VerD	r092	r091			2	B+K,A	720		M	上中段横回避後						20	
+Raphael	VerD	r093	r091			2	B+K,B	730		M	上中段横回避後						25	B入力でプレパラションCへシフト
+Raphael	VerD	r094	r091			2	B+K,K	740		M	上中段横回避後						19	
+Raphael	VerD	r095				1	B+K			-	回避中							
+Raphael	VerD	r096	r095			2	B+K,236	750	ステップアヴァン	-	回避中							回避中 / ステップアヴァンへシフト
+Raphael	VerD	r097	r095			2	B+K,214	760	ステップアリエール	-	回避中							回避中 / ステップアリエールへシフト
+Raphael	VerD	r098				1	A+K	770	ラーヴァフォーム	-								避け性能(対突き・縦・中下段)あり / A+K,A+Kで二回まで出せる
+Raphael	VerD	r099				1	A+K			-	突き・縦回避後							
+Raphael	VerD	r100	r099			2	A+K,A			M	突き・縦回避後							
+Raphael	VerD	r101	r100			3	A+K,A,A	780		M/M	突き・縦回避後						18/20	
+Raphael	VerD	r102	r099			2	A+K,B	790		M	突き・縦回避後						25	B入力でプレパラションCへシフト
+Raphael	VerD	r103	r099			2	A+K,K	800		M	突き・縦回避後						19	
+Raphael	VerD	r104				1	A+K			-	中下段横回避後							
+Raphael	VerD	r105	r104			2	A+K,A			M	中下段横回避後							
+Raphael	VerD	r106	r105			3	A+K,A,B	810		M/M	中下段横回避後						23/23	A,BでプレパラションCへシフト
+Raphael	VerD	r107	r104			2	A+K,B	820		M	中下段横回避後						25	B入力でプレパラションCへシフト
+Raphael	VerD	r108	r104			2	A+K,K	830		M	中下段横回避後						19	
+Raphael	VerD	r109				1	A+K			-	回避中							
+Raphael	VerD	r110	r109			2	A+K,236	840	ステップアヴァン	-	回避中							回避中 / ステップアヴァンへシフト
+Raphael	VerD	r111	r109			2	A+K,214	850	ステップアリエール	-	回避中							回避中 / ステップアリエールへシフト
+Raphael	VerD	r112				1	PA	860	プレパラションA	-								入力なし(シフトで移行)
+Raphael	VerD	r113	r112			2	PA:A	870	ホーンテッドタロン	L							17	
+Raphael	VerD	r114	r112			2	PA:6A			M								
+Raphael	VerD	r115	r114			3	PA:6AB	880	ダークネスフラッド	M/M							19/23	
+Raphael	VerD	r116	r112			2	PA:B	890	クリムゾントラドール	M							28	ホールド可
+Raphael	VerD	r117	r112		r116	2	PA:[B]		クリムゾントラドール	M	ホールド						40	ホールド時はインパクト性能(対縦属性上中段)あり
+Raphael	VerD	r118	r112			2	PA:2B	900	スティングシャドウ	L							20	
+Raphael	VerD	r119				1	PB	910	プレパラションB	-								入力なし(シフトで移行)
+Raphael	VerD	r120	r119			2	PB:A	920	プレパラションA	-								プレパラションAへシフト
+Raphael	VerD	r121	r119			2	PB:6A			M								
+Raphael	VerD	r122	r121			3	PB:6AB	930	ダークネスフラッド	M/M							19/23	
+Raphael	VerD	r123	r119			2	PB:4A	940	バックフレーレ	H							22	
+Raphael	VerD	r124	r119			2	PB:B	950	クリムゾントラドール	M							28	ホールド可
+Raphael	VerD	r125	r119		r124	2	PB:[B]		クリムゾントラドール	M	ホールド						40	ホールド時はインパクト性能(対縦属性上中段)あり
+Raphael	VerD	r126	r119			2	PB:K	960	ベノムトゥキック	M							20	
+Raphael	VerD	r127	r119			2	PB:28	970	軸移動	-								プレパラションBへシフト
+Raphael	VerD	r128				1	PC	980	プレパラションC	-								入力なし(シフトで移行)
+Raphael	VerD	r129	r128			2	PC:A	990	プレパラションA	-								プレパラションAへシフト
+Raphael	VerD	r130	r128			2	PC:6A	1000	ライトニングタロン	H							25	PC:6AでプレパラションBへシフト
+Raphael	VerD	r131	r128			2	PC:B	1010	ドレッドバレル	M							54	
+Raphael	VerD	r132	r128			2	PC:K	1020	ハームサイドキック	H							20	PC:K,214でステップアリエールへシフト(記号OCR不確実)
+Raphael	VerD	r133	r128			2	PC:28	1030	軸移動	-								プレパラションBへシフト
+Raphael	VerD	r134				1	PD	1040	プレパラションD	-								入力なし(シフトで移行)
+Raphael	VerD	r135	r134			2	PD:A	1050	プレパラションA	-								プレパラションAへシフト
+Raphael	VerD	r136	r134			2	PD:6A	1060	テンプルバスター	H							16	
+Raphael	VerD	r137	r134			2	PD:B	1070	ペトロネイル	H							22	PD:BでプレパラションBへシフト
+Raphael	VerD	r138	r134			2	PD:K	1080	ブラックムーン	M							28	
+Raphael	VerD	r139	r134			2	PD:28	1090	軸移動	-								プレパラションBへシフト
+Raphael	VerD	r140				1	8WR6A			H								
+Raphael	VerD	r141	r140			2	8WR6AA			H/H								
+Raphael	VerD	r142	r141			3	8WR6AAB	1100	ブラッドラスト	H/H/M							22/25/25	8WR6AABでプレパラションBへシフト
+Raphael	VerD	r143				1	8WR6B	1110	リードジェザイル	M							28	8WR6BでプレパラションCへシフト
+Raphael	VerD	r144				1	8WR6K	1120	レッグスピア	L							28	スライディング
+Raphael	VerD	r145		r046		1	8WR6A+B	1130	ワイヴァーンテール	M							30	Gキャンセル可
+Raphael	VerD	r146				1	8WR9A			H								
+Raphael	VerD	r147	r146			2	8WR9AA	1140	マーシレスサーベル	H/H							20/18	
+Raphael	VerD	r148	r146			2	8WR9AB	1150	ノートリアスストライカー	H/L							20/19	8WR9ABでプレパラションBへシフト
+Raphael	VerD	r149				1	8WR9B	1160	クイックスナイプ	M							32	8WR9BでプレパラションDへシフト
+Raphael	VerD	r150				1	8WR9K	1170	ブラックムーン	M							28	
+Raphael	VerD	r151				1	8WR9A+B	1180	ブラッディーヒム	H/M							15/22	インパクト性能(対横属性上中段)あり / 8WR9A+BでプレパラションBへシフト / 公式『上中』をH/Mとして転記
+Raphael	VerD	r152		r146		1	8WR3A			H								
+Raphael	VerD	r153	r152	r147		2	8WR3AA	1190	マーシレスサーベル	H/H							20/18	
+Raphael	VerD	r154	r152	r148		2	8WR3AB	1200	ノートリアスストライカー	H/L							20/19	8WR3ABでプレパラションBへシフト
+Raphael	VerD	r155		r149		1	8WR3B	1210	クイックスナイプ	M							32	8WR3BでプレパラションDへシフト
+Raphael	VerD	r156		r150		1	8WR3K	1220	ブラックムーン	M							28	
+Raphael	VerD	r157		r151		1	8WR3A+B	1230	ブラッディーヒム	H/M							15/22	インパクト性能(対横属性上中段)あり / 8WR3A+BでプレパラションBへシフト / 公式『上中』をH/Mとして転記
+Raphael	VerD	r158				1	8WR8A			M								
+Raphael	VerD	r159	r158			2	8WR8AA	1240	ダークティアーズ	M/L							22/19	8WR方向の割当は推定(8/2)
+Raphael	VerD	r160	r158			2	8WR8AB	1250	ステラーストローク	M/M							22/27	8WR8ABでプレパラションBへシフト / 8WR方向の割当は推定(8/2)
+Raphael	VerD	r161				1	8WR8B	1260	デスゲイズレイ	L							29	8WR方向の割当は推定(8/2)
+Raphael	VerD	r162				1	8WR8K	1270	ベノムラウンドキック	H							30	8WR方向の割当は推定(8/2)
+Raphael	VerD	r163				1	8WR2A			M								
+Raphael	VerD	r164	r163			2	8WR2AA	1280	ダークティアーズ	M/L							22/19	8WR方向の割当は推定(8/2)
+Raphael	VerD	r165	r163			2	8WR2AB	1290	ステラーストローク	M/M							22/27	8WR2ABでプレパラションBへシフト / 8WR方向の割当は推定(8/2)
+Raphael	VerD	r166				1	8WR2B	1300	デスゲイズレイ	L							29	8WR方向の割当は推定(8/2)
+Raphael	VerD	r167				1	8WR2K	1310	ベノムラウンドキック	H							30	8WR方向の割当は推定(8/2)
+Raphael	VerD	r168				1	8WR7A	1320	ヒールエクサイズ	L							20	8WR方向の割当は推定(7/1)
+Raphael	VerD	r169				1	8WR7B			M								
+Raphael	VerD	r170	r169			2	8WR7BA			M/H								
+Raphael	VerD	r171	r170			3	8WR7BAB	1330	ヴァイパースピナー	M/H/M							24/20/32	8WR方向の割当は推定(7/1)
+Raphael	VerD	r172				1	8WR7K	1340	ハームサイドキック	H							20	8WR7K,214でステップアリエールへシフト / 8WR方向の割当は推定(7/1)
+Raphael	VerD	r173				1	8WR7A+B	1350	フラッターパリング	-								インパクト性能(対横属性上中段)あり / 8WR7A+BでプレパラションBへシフト / 8WR方向の割当は推定(7/1)
+Raphael	VerD	r174	r173			2	8WR7A+B,B	1360	ランページバレット	M/M/M/M/M							4/4/4/4/4	FP中B,⇧or⇩で軸移動 / 公式『中中中中』を5発として転記
+Raphael	VerD	r175	r174			3	8WR7A+B,B,B	1370	ランページバレットプラス	M/M/M/M/M/M							4/4/4/4/4/28	FP中B,BでプレパラションCへシフト / 公式『中中中中・中』を5+1発として転記
+Raphael	VerD	r176		r168		1	8WR1A	1380	ヒールエクサイズ	L							20	8WR方向の割当は推定(7/1)
+Raphael	VerD	r177		r169		1	8WR1B			M								
+Raphael	VerD	r178	r177	r170		2	8WR1BA			M/H								
+Raphael	VerD	r179	r178	r171		3	8WR1BAB	1390	ヴァイパースピナー	M/H/M							24/20/32	8WR方向の割当は推定(7/1)
+Raphael	VerD	r180		r172		1	8WR1K	1400	ハームサイドキック	H							20	8WR1K,214でステップアリエールへシフト / 8WR方向の割当は推定(7/1)
+Raphael	VerD	r181		r173		1	8WR1A+B	1410	フラッターパリング	-								インパクト性能(対横属性上中段)あり / 8WR1A+BでプレパラションBへシフト / 8WR方向の割当は推定(7/1)
+Raphael	VerD	r182	r181	r174		2	8WR1A+B,B	1420	ランページバレット	M/M/M/M/M							4/4/4/4/4	FP中B,⇧or⇩で軸移動 / 公式『中中中中』を5発として転記
+Raphael	VerD	r183	r182	r175		3	8WR1A+B,B,B	1430	ランページバレットプラス	M/M/M/M/M/M							4/4/4/4/4/28	FP中B,BでプレパラションCへシフト / 公式『中中中中・中』を5+1発として転記
+Raphael	VerD	r184				1	8WR4A	1440	バックフレーレ	H							20	8WR4ブロックの割当・判定は推定(OCRでバックフレーレが中と読める)
+Raphael	VerD	r185				1	8WR4B	1450	カダベラスフェザー	M							28	8WR4ブロックの割当・判定は推定(OCRでバックフレーレが中と読める)
+Raphael	VerD	r186		r016		1	8WR4aB	1460	フュネラルドレッド	M!							85	Gキャンセル可 / スライド入力 / 8WR4ブロックの割当・判定は推定(OCRでバックフレーレが中と読める)
+Raphael	VerD	r187				1	8WR4K	1470	ハームサイドキック	H							20	8WR4K,214でステップアリエールへシフト / 8WR4ブロックの割当・判定は推定(OCRでバックフレーレが中と読める)
+Raphael	VerD	r188				1	A+G	1480	フィアーエスコート	T							50	Aで投げぬけ可
+Raphael	VerD	r189				1	B+G	1490	デッドリーホーネット	T							60	Bで投げぬけ可
+Raphael	VerD	r190				1	左投げ	1500	マサクゥルレッスン	T							55	投げ側と同じボタン(AorB)で投げぬけ可
+Raphael	VerD	r191				1	右投げ	1510	アンダーテイカー	T							55	投げ側と同じボタン(AorB)で投げぬけ可
+Raphael	VerD	r192				1	後投げ	1520	ピュアサクリファイス	T							60	投げぬけ不可(ヴォルド、アスタロスは可)
+Raphael	VerD	r193				1	WallJA	1530	ダイバーアルコン	L							24	
+Raphael	VerD	r194				1	WallJB	1540	ダイバーレイド	M							29	
+Raphael	VerD	r195				1	WallJK	1550	ダーククレッセント	M							23	

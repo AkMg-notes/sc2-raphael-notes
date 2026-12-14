@@ -1,5 +1,5 @@
-character	version	move_id	input	startup	on_block	on_hit	on_counter	total_frames	damage	notes
-Raphael	Ver.D	A6	A6	?,?,?,?,?,?,?,Prep B						
-Raphael	Ver.D	236B	236B	?,?,?,?,?,?,Thrust						
-Raphael	Ver.D	AE中B	AE中B	?,?,?,?,?,?,Prep C						
-Raphael	Ver.D	AE中A	AE中A	?,?,?,?,?,?,2G only						
+character	version	id	parent_id	same_as	step	command	official_order	name_jp	hit_level	startup	on_block	on_hit	on_counter	total_frames	damage	notes
+Raphael	Ver.D	r001			1	A			H	14				38		
+Raphael	Ver.D	r002	r001		2	AA	010		H/H							CH連続ヒット、NH時しゃがみ回避可
+Raphael	Ver.D	r003	r001		2	AB	020		H/H		-4	+4	+4			CH連続ヒット、NH時しゃがみ回避可
+Raphael	Ver.D	r004	r001		2	A2A	030		H/L							CH連続ヒット

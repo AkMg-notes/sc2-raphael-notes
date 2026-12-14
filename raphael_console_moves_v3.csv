@@ -1,0 +1,221 @@
+character,version,id,parent_id,same_as,variant_of,step,command,official_order,name_jp,name_reading,hit_level,condition,startup,on_block,on_hit,on_counter,total_frames,damage,range,side_left,side_right,hint,notes
+Raphael,ConsoleJP,rap001,,,,1,A,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap002,rap001,,,2,AA,010,チェーンバイオネット,チェーンバイオネット,H/H,,,,,,,,,,,,一段目Gキャンセル可
+Raphael,ConsoleJP,rap003,rap001,,,2,AB,020,フラッシュバレット,フラッシュバレット,H/H,,,,,,,,,,,,"A,[B]でプレパラションDへシフト"
+Raphael,ConsoleJP,rap004,rap001,,,2,A2A,030,サーペンタイン,サーペンタイン,H/L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap005,,,,1,A6,040,ライトニングタロン,ライトニングタロン,H,,,,,,,,,,,,[A]6でプレパラションBへシフト
+Raphael,ConsoleJP,rap006,,,,1,4A,050,ヴォイスシェイパー,ヴォイスシェイパー,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap007,,,,1,1A,060,エボニータロン,エボニータロン,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap008,,,,1,2A,070,ロストタロン,ロストタロン,SM,,,,,,,,,,,,
+Raphael,ConsoleJP,rap009,,,,1,3A,080,ブラッドスライド,ブラッドスライド,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap010,,,,1,6A,090,テンプルバスター,テンプルバスター,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap011,,,,1,66A,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap012,rap011,,,2,66AA,,,,H/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap013,rap012,,,3,66AAB,100,ブラッドラスト,ブラッドラスト,H/H/M,,,,,,,,,,,,"66A,B+Kでヴァンピールフォームへシフト / 66A,A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap014,,,,1,44A,110,バックフルーレ,バックフルーレ,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap015,rap014,,,2,44aB,120,フュネラルドレッド,フュネラルドレッド,M!,,,,,,,,,,,,Gキャンセル可
+Raphael,ConsoleJP,rap016,,,,1,B,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap017,rap016,,,2,BB,130,ダブルフラップ,ダブルフラップ,M/M,,,,,,,,,,,,一段目Gキャンセル可
+Raphael,ConsoleJP,rap018,,,,1,4B,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap019,rap018,,,2,4BB,140,バイザースプリット,バイザースプリット,H/M,,,,,,,,,,,,二段目ホールド可
+Raphael,ConsoleJP,rap020,rap018,,rap019,2,4B[B],,バイザースプリット,バイザースプリット,H/M,二段目ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap021,,,,1,1B,,,,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap022,rap021,,,2,1BB,150,クレバーニードル,クレバーニードル,L/L,,,,,,,,,,,,二段目ディレイ可
+Raphael,ConsoleJP,rap023,,,,1,2B,160,ヴォイドコール,ヴォイドコール,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap024,,,,1,3B,170,ファルコンスレイヤー,ファルコンスレイヤー,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap025,,,,1,6B,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap026,rap025,,,2,6BB,180,ラピッドタック,ラピッドタック,H/H,,,,,,,,,,,,"6[B]でプレパラションDへシフト / 6B,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap027,rap026,,,3,6BB1A+B,190,ラピッドタック～フラッターパリング,ラピッドタック～フラッターパリング,H/H,,,,,,,,,,,,"特殊行動 / インパクト性能(対横属性上中段)あり / 6B,B1[A]+[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap028,rap027,,,4,"6BB1A+B,B",200,ランページバレット,ランページバレット,M/M/M/M/M/M/M,,,,,,,,,,,,"ディレイ可 / FP中B,↑or↓で軸移動～プレパラションBへシフト"
+Raphael,ConsoleJP,rap029,rap028,,,5,"6BB1A+B,B,B",210,ランページバレットプラス,ランページバレットプラス,M/M/M/M/M/M/M/M,,,,,,,,,,,,"FP中B,[B]でプレパラションCへシフト"
+Raphael,ConsoleJP,rap030,rap026,,,3,6BBB,220,ラピッドタックプラス,ラピッドタックプラス,H/H/M,,,,,,,,,,,,"6B,B,[B]でプレパラションCへシフト"
+Raphael,ConsoleJP,rap031,,,,1,66B,230,リードジェザイル,リードジェザイル,M,,,,,,,,,,,,66[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap032,,,,1,44B,240,カダベラスフェザー,カダベラスフェザー,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap033,,,,1,K,250,ベノムハイキック,ベノムハイキック,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap034,,,,1,4K,260,ヘッドハンターキック,ヘッドハンターキック,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap035,,,,1,1K,270,タランテラタップキック,タランテラタップキック,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap036,,,,1,2K,280,ハームローキック,ハームローキック,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap037,,,,1,3K,290,ベノムトゥキック,ベノムトゥキック,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap038,,,,1,6K,300,ポイズンヒールインパクト,ポイズンヒールインパクト,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap039,,,,1,66K,310,ブラックムーン,ブラックムーン,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap040,,,,1,44K,320,ハームサイドキック,ハームサイドキック,H,,,,,,,,,,,,"44K,214でステップアリエールへシフト"
+Raphael,ConsoleJP,rap041,,,,1,A+B,330,ルーアンボナパルト,ルーアンボナパルト,M/M,,,,,,,,,,,,ホールド可
+Raphael,ConsoleJP,rap042,,,rap041,1,[A+B],,ルーアンボナパルト,ルーアンボナパルト,M/M,ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap043,rap041,,,2,"A+B,A",340,ルーアンボナパルトプラス,ルーアンボナパルトプラス,M/M/L,,,,,,,,,,,,一段目ホールド可
+Raphael,ConsoleJP,rap044,rap041,,rap043,2,"[A+B],A",,ルーアンボナパルトプラス,ルーアンボナパルトプラス,M/M/L,一段目ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap045,,,,1,4A+B,350,ハヴォックストーム,ハヴォックストーム,M/M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap046,,,,1,3A+B,360,サイフォンブラッド,サイフォンブラッド,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap047,,,,1,66A+B,370,ワイヴァーンテール,ワイヴァーンテール,M,,,,,,,,,,,,Gキャンセル可
+Raphael,ConsoleJP,rap048,,,,1,9A+B,380,ブラッディーヒム,ブラッディーヒム,H/M,,,,,,,,,,,,インパクト性能(対横属性上中段)あり / 9[A]+[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap049,,,,1,1A+B,390,フラッターパリング,フラッターパリング,-,,,,,,,,,,,,インパクト性能(対横属性上中段)あり / 1[A]+[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap050,rap049,,,2,"1A+B,B",400,ランページバレット,ランページバレット,M/M/M/M/M/M/M,,,,,,,,,,,,"ディレイ可 / FP中B,↑or↓で軸移動～プレパラションBへシフト"
+Raphael,ConsoleJP,rap051,rap050,,,3,"1A+B,B,B",410,ランページバレットプラス,ランページバレットプラス,M/M/M/M/M/M/M/M,,,,,,,,,,,,"FP中B,[B]でプレパラションCへシフト"
+Raphael,ConsoleJP,rap052,,,,1,FCA,420,ロストタロン,ロストタロン,SM,,,,,,,,,,,,
+Raphael,ConsoleJP,rap053,,,,1,FC3A,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap054,rap053,,,2,FC3AA,,,,H/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap055,rap054,,,3,FC3AAB,430,ミッドナイトテラー,ミッドナイトテラー,H/H/L,,,,,,,,,,,,"FC3A,A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap056,,,,1,FCB,440,スケイルファング,スケイルファング,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap057,,,,1,FC3B,450,スティングシャドウ,スティングシャドウ,L,,,,,,,,,,,,FC3[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap058,,,,1,FCK,460,ハームローキック,ハームローキック,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap059,,,,1,WSA,470,フレンジィタロン,フレンジィタロン,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap060,,,,1,WSB,480,バーストフラップ,バーストフラップ,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap061,,,,1,WSK,490,ライジングハームキック,ライジングハームキック,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap062,,,,1,WSA+B,500,ワイヴァーンレイジング,ワイヴァーンレイジング,H,,,,,,,,,,,,WS[A]+[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap063,,,,1,BTA,510,バイオネットターン,バイオネットターン,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap064,,,,1,BTB,520,フラップターン,フラップターン,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap065,,,,1,BTK,530,ベノムハイキックターン,ベノムハイキックターン,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap066,,,,1,FCBTA,540,シンクターンバイオネット,シンクターンバイオネット,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap067,,,,1,FCBTB,550,シンクターンフラップ,シンクターンフラップ,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap068,,,,1,FCBTK,560,シンクターンハームロー,シンクターンハームロー,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap069,,,,1,WJA,570,エアアルコン,エアアルコン,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap070,,,,1,WJB,580,エアレイド,エアレイド,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap071,,,,1,WJK,590,カオスクレッセント,カオスクレッセント,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap072,,,,1,WLA,600,ダイバーアルコン,ダイバーアルコン,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap073,,,,1,WLB,610,ダイバーレイド,ダイバーレイド,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap074,,,,1,WLK,620,ダーククレッセント,ダーククレッセント,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap075,,,,1,236,630,ステップアヴァン,ステップアヴァン,-,,,,,,,,,,,,前方ステップ / 近距離で上段及び突き攻撃をくぐった時、自動反撃発動
+Raphael,ConsoleJP,rap076,rap075,,,2,236A,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap077,rap076,,,3,236AB,640,スカーレットロアー,スカーレットロアー,M/M,,,,,,,,,,,,二段目ホールド可
+Raphael,ConsoleJP,rap078,rap076,,rap077,3,236A[B],,スカーレットロアー,スカーレットロアー,M/M,二段目ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap079,rap075,,,2,236B,650,ドレッドバレル,ドレッドバレル,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap080,rap075,,,2,236K,660,ベノムトゥキック,ベノムトゥキック,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap081,rap075,,,2,236A+B,670,ファーレンアビス,ファーレンアビス,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap082,,,,1,214,680,ステップアリエール,ステップアリエール,-,,,,,,,,,,,,後方ステップ
+Raphael,ConsoleJP,rap083,rap082,,,2,214A,690,ホーンテッドタロン,ホーンテッドタロン,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap084,rap082,,,2,214B,700,クリムゾントラドール,クリムゾントラドール,M,,,,,,,,,,,,ホールド可 / ホールド時はインパクト性能(対縦属性上中段)あり
+Raphael,ConsoleJP,rap085,rap082,,rap084,2,214[B],,クリムゾントラドール,クリムゾントラドール,M,ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap086,rap082,,,2,214K,710,アンブレスクローキック,アンブレスクローキック,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap087,rap082,,,2,214236,720,ステップアヴァン,ステップアヴァン,-/-,,,,,,,,,,,,ステップアヴァンへシフト
+Raphael,ConsoleJP,rap088,,,,1,B+K,730,ルーガルフォーム,ルーガルフォーム,-,,,,,,,,,,,,避け性能(対突き・縦・上中段)あり / ホールド可
+Raphael,ConsoleJP,rap089,,,,1,B+K,,,,-,突き・縦回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap090,rap089,,,2,"B+K,A",740,,,M/M,突き・縦回避後,,,,,,,,,,,[A]で後半をキャンセルしてプレパラCへシフト
+Raphael,ConsoleJP,rap091,rap089,,,2,"B+K,B",750,,,M,突き・縦回避後,,,,,,,,,,,[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap092,rap089,,,2,"B+K,K",760,,,M,突き・縦回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap093,,,,1,B+K,,,,-,上中段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap094,rap093,,,2,"B+K,A",770,,,M,上中段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap095,rap093,,,2,"B+K,B",780,,,M,上中段横回避後,,,,,,,,,,,[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap096,rap093,,,2,"B+K,K",790,,,M,上中段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap097,,,,1,B+K,,,,-,回避中,,,,,,,,,,,
+Raphael,ConsoleJP,rap098,rap097,,,2,"B+K,236",800,ステップアヴァン,ステップアヴァン,-,回避中,,,,,,,,,,,ステップアヴァンへシフト
+Raphael,ConsoleJP,rap099,rap097,,,2,"B+K,214",810,ステップアリエール,ステップアリエール,-,回避中,,,,,,,,,,,ステップアリエールへシフト
+Raphael,ConsoleJP,rap100,,,,1,A+K,820,ラーヴァフォーム,ラーヴァフォーム,-,,,,,,,,,,,,"避け性能(対突き・縦・中下段)あり / A+K,A+Kで二回まで出せる / ホールド可"
+Raphael,ConsoleJP,rap101,,,,1,A+K,,,,-,突き・縦回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap102,rap101,,,2,"A+K,A",830,,,M/M,突き・縦回避後,,,,,,,,,,,[A]で後半をキャンセルしてプレパラCへシフト
+Raphael,ConsoleJP,rap103,rap101,,,2,"A+K,B",840,,,M,突き・縦回避後,,,,,,,,,,,[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap104,rap101,,,2,"A+K,K",850,,,M,突き・縦回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap105,,,,1,A+K,,,,-,中下段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap106,rap105,,,2,"A+K,A",,,,M,中下段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap107,rap106,,,3,"A+K,A,B",860,,,M/M,中下段横回避後,,,,,,,,,,,"A,[B]でプレパラションCへシフト"
+Raphael,ConsoleJP,rap108,rap105,,,2,"A+K,B",870,,,M,中下段横回避後,,,,,,,,,,,[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap109,rap105,,,2,"A+K,K",880,,,M,中下段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap110,,,,1,A+K,,,,-,回避中,,,,,,,,,,,
+Raphael,ConsoleJP,rap111,rap110,,,2,"A+K,236",890,ステップアヴァン,ステップアヴァン,-,回避中,,,,,,,,,,,ステップアヴァンへシフト
+Raphael,ConsoleJP,rap112,rap110,,,2,"A+K,214",900,ステップアリエール,ステップアリエール,-,回避中,,,,,,,,,,,ステップアリエールへシフト
+Raphael,ConsoleJP,rap113,,,,1,VF,910,ヴァンピールフォーム,ヴァンピールフォーム,-,,,,,,,,,,,,避け性能(対突き・縦・上中段)あり / Gキャンセル可 / ホールド可
+Raphael,ConsoleJP,rap114,,,,1,VF,,,,-,突き・縦回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap115,rap114,,,2,"VF,A",920,,,M/M,突き・縦回避後,,,,,,,,,,,[A]で後半をキャンセルしてプレパラCへシフト
+Raphael,ConsoleJP,rap116,rap114,,,2,"VF,B",930,,,M,突き・縦回避後,,,,,,,,,,,[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap117,rap114,,,2,"VF,K",940,,,M,突き・縦回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap118,,,,1,VF,,,,-,上中段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap119,rap118,,,2,"VF,A",950,,,M,上中段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap120,rap118,,,2,"VF,B",960,,,M,上中段横回避後,,,,,,,,,,,[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap121,rap118,,,2,"VF,K",970,,,M,上中段横回避後,,,,,,,,,,,
+Raphael,ConsoleJP,rap122,,,,1,VF,,,,-,回避中,,,,,,,,,,,
+Raphael,ConsoleJP,rap123,rap122,,,2,"VF,236",980,ステップアヴァン,ステップアヴァン,-,回避中,,,,,,,,,,,ステップアヴァンへシフト
+Raphael,ConsoleJP,rap124,rap122,,,2,"VF,214",990,ステップアリエール,ステップアリエール,-,回避中,,,,,,,,,,,ステップアリエールへシフト
+Raphael,ConsoleJP,rap125,,,,1,PA,1000,プレパラションA,プレパラションA,-,,,,,,,,,,,,インパクト性能(対横)あり / ボタンをホールドすることで構えを維持
+Raphael,ConsoleJP,rap126,rap125,,,2,PA:A,1010,ホーンテッドタロン,ホーンテッドタロン,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap127,rap125,,,2,PA:6A,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap128,rap127,,,3,PA:6AB,1020,ダークネスフラッド,ダークネスフラッド,M/M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap129,rap125,,,2,PA:B,1030,クリムゾントラドール,クリムゾントラドール,M,,,,,,,,,,,,ホールド可 / ホールド時はインパクト性能(対縦属性上中段)あり
+Raphael,ConsoleJP,rap130,rap125,,rap129,2,PA:[B],,クリムゾントラドール,クリムゾントラドール,M,ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap131,rap125,,,2,PA:2B,1040,スティングシャドウ,スティングシャドウ,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap132,,,,1,PB,1050,プレパラションB,プレパラションB,-,,,,,,,,,,,,
+Raphael,ConsoleJP,rap133,rap132,,,2,PB:A,1060,プレパラションA,プレパラションA,-,,,,,,,,,,,,プレパラションAへシフト
+Raphael,ConsoleJP,rap134,rap132,,,2,PB:6A,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap135,rap134,,,3,PB:6AB,1070,ダークネスフラッド,ダークネスフラッド,M/M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap136,rap132,,,2,PB:4A,1080,バックフルーレ,バックフルーレ,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap137,rap132,,,2,PB:B,1090,クリムゾントラドール,クリムゾントラドール,M,,,,,,,,,,,,ホールド可 / ホールド時はインパクト性能(対縦属性上中段)あり
+Raphael,ConsoleJP,rap138,rap132,,rap137,2,PB:[B],,クリムゾントラドール,クリムゾントラドール,M,ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap139,rap132,,,2,PB:K,1100,ベノムトゥキック,ベノムトゥキック,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap140,rap132,,,2,PB:8,1110,軸移動～プレパラションB,軸移動～プレパラションB,-,,,,,,,,,,,,プレパラションBへシフト / 公式ではPB:8orPB:2の1行
+Raphael,ConsoleJP,rap141,rap132,,,2,PB:2,,軸移動～プレパラションB,軸移動～プレパラションB,-,,,,,,,,,,,,プレパラションBへシフト / 公式ではPB:8orPB:2の1行(PB:8の行と同じ公式行)
+Raphael,ConsoleJP,rap142,,,,1,PC,1120,プレパラションC,プレパラションC,-,,,,,,,,,,,,
+Raphael,ConsoleJP,rap143,rap142,,,2,PC:A,1130,プレパラションA,プレパラションA,-,,,,,,,,,,,,プレパラションAへシフト
+Raphael,ConsoleJP,rap144,rap142,,,2,PC:6A,1140,ライトニングタロン,ライトニングタロン,H,,,,,,,,,,,,PC:6[A]でプレパラションBへシフト
+Raphael,ConsoleJP,rap145,rap142,,,2,PC:B,1150,ドレッドバレル,ドレッドバレル,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap146,rap142,,,2,PC:K,1160,ハームサイドキック,ハームサイドキック,H,,,,,,,,,,,,"PC:K,214でステップアリエールへシフト"
+Raphael,ConsoleJP,rap147,rap142,,,2,PC:8,1170,軸移動～プレパラションB,軸移動～プレパラションB,-,,,,,,,,,,,,プレパラションBへシフト / 公式ではPC:8orPC:2の1行
+Raphael,ConsoleJP,rap148,rap142,,,2,PC:2,,軸移動～プレパラションB,軸移動～プレパラションB,-,,,,,,,,,,,,プレパラションBへシフト / 公式ではPC:8orPC:2の1行(PC:8の行と同じ公式行)
+Raphael,ConsoleJP,rap149,,,,1,PD,1180,プレパラションD,プレパラションD,-,,,,,,,,,,,,Gキャンセル可 / 4で後退可
+Raphael,ConsoleJP,rap150,rap149,,,2,PD:A,1190,プレパラションA,プレパラションA,-,,,,,,,,,,,,プレパラションAへシフト
+Raphael,ConsoleJP,rap151,rap149,,,2,PD:6A,1200,ハーケンビューゼ,ハーケンビューゼ,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap152,rap149,,,2,PD:B,1210,ペトロネイル,ペトロネイル,H,,,,,,,,,,,,PD:[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap153,rap149,,,2,PD:K,1220,ブラックムーン,ブラックムーン,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap154,rap149,,,2,PD:8,1230,軸移動～プレパラションB,軸移動～プレパラションB,-,,,,,,,,,,,,プレパラションBへシフト / 公式ではPD:8orPD:2の1行
+Raphael,ConsoleJP,rap155,rap149,,,2,PD:2,,軸移動～プレパラションB,軸移動～プレパラションB,-,,,,,,,,,,,,プレパラションBへシフト / 公式ではPD:8orPD:2の1行(PD:8の行と同じ公式行)
+Raphael,ConsoleJP,rap156,,,,1,8WR6A,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap157,rap156,,,2,8WR6AA,,,,H/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap158,rap157,rap013,,3,8WR6AAB,1240,ブラッドラスト,ブラッドラスト,H/H/M,,,,,,,,,,,,"8WR6A,B+Kでヴァンピールフォームへシフト / 8WR6A,A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap159,,rap031,,1,8WR6B,1250,リードジェザイル,リードジェザイル,M,,,,,,,,,,,,8WR6[B]でプレパラションCへシフト
+Raphael,ConsoleJP,rap160,,,,1,8WR6K,1260,レッグスピア,レッグスピア,L,,,,,,,,,,,,スライディング
+Raphael,ConsoleJP,rap161,,rap047,,1,8WR6A+B,1270,ワイヴァーンテール,ワイヴァーンテール,M,,,,,,,,,,,,Gキャンセル可
+Raphael,ConsoleJP,rap162,,,,1,8WR9A,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap163,rap162,,,2,8WR9AA,1280,マーシレスサーベル,マーシレスサーベル,H/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap164,rap162,,,2,8WR9AB,1290,ノートリアスストライカー,ノートリアスストライカー,H/L,,,,,,,,,,,,"8WR9A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap165,,,,1,8WR9B,1300,クイックスナイプ,クイックスナイプ,M,,,,,,,,,,,,8WR9[B]でプレパラションDへシフト
+Raphael,ConsoleJP,rap166,,,,1,8WR9K,1310,ブラックムーン,ブラックムーン,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap167,,,,1,8WR9A+B,1320,ブラッディーヒム,ブラッディーヒム,H/M,,,,,,,,,,,,インパクト性能(対横属性上中段)あり / 8WR9[A]+[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap168,,,,1,8WR3A,,,,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap169,rap168,rap163,,2,8WR3AA,1330,マーシレスサーベル,マーシレスサーベル,H/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap170,rap168,rap164,,2,8WR3AB,1340,ノートリアスストライカー,ノートリアスストライカー,H/L,,,,,,,,,,,,"8WR3A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap171,,rap165,,1,8WR3B,1350,クイックスナイプ,クイックスナイプ,M,,,,,,,,,,,,8WR3[B]でプレパラションDへシフト
+Raphael,ConsoleJP,rap172,,rap166,,1,8WR3K,1360,ブラックムーン,ブラックムーン,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap173,,rap167,,1,8WR3A+B,1370,ブラッディーヒム,ブラッディーヒム,H/M,,,,,,,,,,,,インパクト性能(対横属性上中段)あり / 8WR3[A]+[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap174,,,,1,8WR8A,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap175,rap174,,,2,8WR8AA,1380,ダークティアーズ,ダークティアーズ,M/L,,,,,,,,,,,,"8WR8A,B+Kでヴァンピールフォームへシフト"
+Raphael,ConsoleJP,rap176,rap174,,,2,8WR8AB,1390,ステラーストローク,ステラーストローク,M/M,,,,,,,,,,,,"8WR8A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap177,,,,1,8WR8B,1400,デスゲイズレイ,デスゲイズレイ,L,,,,,,,,,,,,"8WR8B,B+Kでヴァンピールフォームへシフト(一段目ヒット時のみ)"
+Raphael,ConsoleJP,rap178,,,,1,8WR8K,1410,ベノムラウンドキック,ベノムラウンドキック,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap179,,,,1,8WR8A+B,1420,ルーアンボナパルト,ルーアンボナパルト,M/M,,,,,,,,,,,,ホールド可
+Raphael,ConsoleJP,rap180,,,rap179,1,8WR8[A+B],,ルーアンボナパルト,ルーアンボナパルト,M/M,ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap181,rap179,,,2,"8WR8A+B,A",1430,ルーアンボナパルトプラス,ルーアンボナパルトプラス,M/M/L,,,,,,,,,,,,一段目ホールド可
+Raphael,ConsoleJP,rap182,rap179,,rap181,2,"8WR8[A+B],A",,ルーアンボナパルトプラス,ルーアンボナパルトプラス,M/M/L,一段目ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap183,,,,1,8WR2A,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap184,rap183,rap175,,2,8WR2AA,1440,ダークティアーズ,ダークティアーズ,M/L,,,,,,,,,,,,"8WR2A,B+Kでヴァンピールフォームへシフト"
+Raphael,ConsoleJP,rap185,rap183,rap176,,2,8WR2AB,1450,ステラーストローク,ステラーストローク,M/M,,,,,,,,,,,,"8WR2A,[B]でプレパラションBへシフト"
+Raphael,ConsoleJP,rap186,,rap177,,1,8WR2B,1460,デスゲイズレイ,デスゲイズレイ,L,,,,,,,,,,,,"8WR2B,B+Kでヴァンピールフォームへシフト(一段目ヒット時のみ)"
+Raphael,ConsoleJP,rap187,,rap178,,1,8WR2K,1470,ベノムラウンドキック,ベノムラウンドキック,H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap188,,rap179,,1,8WR2A+B,1480,ルーアンボナパルト,ルーアンボナパルト,M/M,,,,,,,,,,,,ホールド可
+Raphael,ConsoleJP,rap189,,,rap188,1,8WR2[A+B],,ルーアンボナパルト,ルーアンボナパルト,M/M,ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap190,rap188,rap181,,2,"8WR2A+B,A",1490,ルーアンボナパルトプラス,ルーアンボナパルトプラス,M/M/L,,,,,,,,,,,,一段目ホールド可
+Raphael,ConsoleJP,rap191,rap188,,rap190,2,"8WR2[A+B],A",,ルーアンボナパルトプラス,ルーアンボナパルトプラス,M/M/L,一段目ホールド,,,,,,,,,,,ホールド可の別行
+Raphael,ConsoleJP,rap192,,,,1,8WR7A,1500,ヒールエクサイズ,ヒールエクサイズ,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap193,,,,1,8WR7B,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap194,rap193,,,2,8WR7BA,,,,M/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap195,rap194,,,3,8WR7BAB,1510,ヴァイパースピナー,ヴァイパースピナー,M/H/M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap196,,,,1,8WR7K,1520,ハームサイドキック,ハームサイドキック,H,,,,,,,,,,,,"8WR7K,214でステップアリエールへシフト"
+Raphael,ConsoleJP,rap197,,,,1,8WR7A+B,1530,フラッターパリング,フラッターパリング,-,,,,,,,,,,,,インパクト性能(対横属性上中段)あり / 8WR7[A]+[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap198,rap197,,,2,"8WR7A+B,B",1540,ランページバレット,ランページバレット,M/M/M/M/M/M/M,,,,,,,,,,,,"ディレイ可 / FP中B,↑or↓で軸移動～プレパラションBへシフト"
+Raphael,ConsoleJP,rap199,rap198,,,3,"8WR7A+B,B,B",1550,ランページバレットプラス,ランページバレットプラス,M/M/M/M/M/M/M/M,,,,,,,,,,,,"FP中B,[B]でプレパラションCへシフト"
+Raphael,ConsoleJP,rap200,,rap192,,1,8WR1A,1560,ヒールエクサイズ,ヒールエクサイズ,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap201,,,,1,8WR1B,,,,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap202,rap201,,,2,8WR1BA,,,,M/H,,,,,,,,,,,,
+Raphael,ConsoleJP,rap203,rap202,rap195,,3,8WR1BAB,1570,ヴァイパースピナー,ヴァイパースピナー,M/H/M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap204,,rap196,,1,8WR1K,1580,ハームサイドキック,ハームサイドキック,H,,,,,,,,,,,,"8WR1K,214でステップアリエールへシフト"
+Raphael,ConsoleJP,rap205,,rap197,,1,8WR1A+B,1590,フラッターパリング,フラッターパリング,-,,,,,,,,,,,,インパクト性能(対横属性上中段)あり / 8WR1[A]+[B]でプレパラションBへシフト
+Raphael,ConsoleJP,rap206,rap205,rap198,,2,"8WR1A+B,B",1600,ランページバレット,ランページバレット,M/M/M/M/M/M/M,,,,,,,,,,,,"ディレイ可 / FP中B,↑or↓で軸移動～プレパラションBへシフト"
+Raphael,ConsoleJP,rap207,rap206,rap199,,3,"8WR1A+B,B,B",1610,ランページバレットプラス,ランページバレットプラス,M/M/M/M/M/M/M/M,,,,,,,,,,,,"FP中B,[B]でプレパラションCへシフト"
+Raphael,ConsoleJP,rap208,,,,1,8WR4A,1620,バックフルーレ,バックフルーレ,H,,,,,,,,,,,,判定H(ユーザー確認。公式HTMLは中)
+Raphael,ConsoleJP,rap209,,rap032,,1,8WR4B,1630,カダベラスフェザー,カダベラスフェザー,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap210,rap208,rap015,,2,8WR4aB,1640,フュネラルドレッド,フュネラルドレッド,M!,,,,,,,,,,,,Gキャンセル可
+Raphael,ConsoleJP,rap211,,rap040,,1,8WR4K,1650,ハームサイドキック,ハームサイドキック,H,,,,,,,,,,,,"8WR4K,214でステップアリエールへシフト"
+Raphael,ConsoleJP,rap212,,,,1,8WR4A+B,1660,ハヴォックストーム,ハヴォックストーム,M/M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap213,,,,1,A+G,1670,フィアーエスコート,フィアーエスコート,T,,,,,,,,,,,,Aで投げぬけ可
+Raphael,ConsoleJP,rap214,,,,1,B+G,1680,デッドリーホーネット,デッドリーホーネット,T,,,,,,,,,,,,Bで投げぬけ可
+Raphael,ConsoleJP,rap215,,,,1,左投げ,1690,マサクゥルレッスン,マサクゥルレッスン,T,,,,,,,,,,,,投げ側と同じボタン(AorB)で投げぬけ可
+Raphael,ConsoleJP,rap216,,,,1,右投げ,1700,アンダーテイカー,アンダーテイカー,T,,,,,,,,,,,,投げ側と同じボタン(AorB)で投げぬけ可
+Raphael,ConsoleJP,rap217,,,,1,後投げ,1710,ピュアサクリファイス,ピュアサクリファイス,T,,,,,,,,,,,,投げぬけ不可(ヴォルド、アスタロスは可)
+Raphael,ConsoleJP,rap218,,,,1,WallJA,1720,ダイバーアルコン,ダイバーアルコン,L,,,,,,,,,,,,
+Raphael,ConsoleJP,rap219,,,,1,WallJB,1730,ダイバーレイド,ダイバーレイド,M,,,,,,,,,,,,
+Raphael,ConsoleJP,rap220,,,,1,WallJK,1740,ダーククレッセント,ダーククレッセント,M,,,,,,,,,,,,
